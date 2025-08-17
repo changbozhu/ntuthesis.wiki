@@ -36,7 +36,7 @@ ntuthesis 的目标在于简化学位论文/书籍/报告的撰写，利用 LaTe
 
 
 事实上，
- ntuthesis 模版可以在目前主流的 [LaTeX](https://en.wikibooks.org/wiki/LaTeX/Introduction) 编译系统中使用，如TeXLive和MiKTeX。因CTeX套装已停止维护，**不再建议使用** （请勿混淆CTeX套装与ctex宏包。CTeX套装是集成了许多LaTeX组件的LaTeX编译系统。 [ctex](https://ctan.org/pkg/ctex?lang=en) 宏包如同ntuthesis ，是LaTeX命令集，其维护状态活跃，并被主流的 LaTeX 编译系统默认集成，是几乎所有 LaTeX 中文文档的核心架构）。表\ref{tab:os-latex-editor}给出了各个操作系统上推荐的 [LaTeX编译系统](https://en.wikibooks.org/wiki/LaTeX/Installation)  和 [LaTeX文本编辑器](https://en.wikibooks.org/wiki/LaTeX/Installation)。
+ ntuthesis 模板可以在目前主流的 [LaTeX](https://en.wikibooks.org/wiki/LaTeX/Introduction) 编译系统中使用，如TeXLive和MiKTeX。因CTeX套装已停止维护，**不再建议使用** （请勿混淆CTeX套装与ctex宏包。CTeX套装是集成了许多LaTeX组件的LaTeX编译系统。 [ctex](https://ctan.org/pkg/ctex?lang=en) 宏包如同ntuthesis ，是LaTeX命令集，其维护状态活跃，并被主流的 LaTeX 编译系统默认集成，是几乎所有 LaTeX 中文文档的核心架构）。表\ref{tab:os-latex-editor}给出了各个操作系统上推荐的 [LaTeX编译系统](https://en.wikibooks.org/wiki/LaTeX/Installation)  和 [LaTeX文本编辑器](https://en.wikibooks.org/wiki/LaTeX/Installation)。
 
 
 各操作系统上推荐的编译系统与编辑器
