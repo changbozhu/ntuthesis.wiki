@@ -12,7 +12,9 @@
 
 ntuthesis 模板基于中国科学院大学学位论文[ucasthesis模板](https://github.com/mohuangrui/ucasthesis)进一步开发而来。
 
-# 背景介绍
+# 引言
+
+## 背景介绍
  ntuthesis 模板是专门为应对中文书籍/学位论文/报告等排版设计的LaTeX解决方案，其设计理念在于平衡专业排版需求与用户友好性。ntuthesis 将 LaTeX 的复杂性高度封装，开放出简单的接口，以方便用户使用。针对中文排版常见痛点提供开箱即用的解决方案：
 
 - 1. 提供规范的格式一致的制图与排版方案，兼容 LaTeX 中流行广泛的TikZ绘图系统，尤其针对概率与机器学习绘图提供了自定义增强宏包。
@@ -23,7 +25,7 @@ ntuthesis 模板基于中国科学院大学学位论文[ucasthesis模板](https:
 
 ntuthesis 的目标在于简化学位论文/书籍/报告的撰写，利用 LaTeX 格式与内容分离的特征，模板将格式设计好后，作者可只需关注内容本身，在处理理工类论文、书籍、报告等排版时具有用户友好、高效美观的特点。相比于MS Office/WPS Office，LaTeX可以解放你排版所浪费的宝贵时间。 同时，ntuthesis 有着整洁一致的代码结构和扼要的注解，对文档的仔细阅读可为初学者提供一个学习 LaTeX 的窗口。
 
-# 系统要求
+## 系统要求
 
 支持的操作系统及 TeXLive版本详细说明如下：
 
@@ -49,13 +51,13 @@ ntuthesis 的目标在于简化学位论文/书籍/报告的撰写，利用 LaTe
 
 LaTeX编译系统，如TeXLive（MacTeX为针对MacOS的TeXLive)，用于提供编译环境，LaTeX文本编辑器 (如Texmaker) 用于编辑TeX源文件。请从各软件官网下载安装程序，勿使用不明程序源。LaTeX编译系统和LaTeX编辑器分别安装成功后，即完成了LaTeX的系统配置，无需其他手动干预和配置。若系统原带有旧版的LaTeX编译系统并想安装新版，请**先卸载干净旧版再安装新版**。
 
-# 问题反馈
+## 问题反馈
 
 请见[问题反馈](https://github.com/changbozhu/ntuthesis/issues/) 
 
 欢迎大家有效地反馈模板不足之处，一起不断改进模板。希望大家向同事积极推广 LaTeX，一起更高效地写论文、书籍、报告等。
 
-# 模板下载
+## 模板下载
 [Github/ntuthesis](https://github.com/changbozhu/ntuthesis)
 
 [字体下载](https://gofile.me/77KDf/jFhXkred0)
