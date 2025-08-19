@@ -12,3 +12,5 @@
 `ntuthesis`  模板基于中国科学院大学学位论文[ucasthesis模板](https://github.com/mohuangrui/ucasthesis)进一步开发而来。
 
 # [1.引言](https://github.com/changbozhu/ntuthesis/wiki/1.%E5%BC%95%E8%A8%80)
+
+# [2.ntuthesis快速入门](https://github.com/changbozhu/ntuthesis/wiki/2.ntuthesis%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8)
