@@ -10,3 +10,5 @@
 随本项目分发的南通大学logo仅用于制作封面。这些图形南通大学公布的下载站点获取，除裁剪周边空白外，项目维护者未进行任何其他修改。 请注意：相关图形与文字都属于原机构的注册商标，除此模板外，请勿用于其他用途。
 
 `ntuthesis`  模板基于中国科学院大学学位论文[ucasthesis模板](https://github.com/mohuangrui/ucasthesis)进一步开发而来。
+
+# [1.引言](https://github.com/changbozhu/ntuthesis/wiki/1.%E5%BC%95%E8%A8%80)
