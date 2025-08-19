@@ -14,3 +14,5 @@
 # [1.引言](https://github.com/changbozhu/ntuthesis/wiki/1.%E5%BC%95%E8%A8%80)
 
 # [2.ntuthesis快速入门](https://github.com/changbozhu/ntuthesis/wiki/2.ntuthesis%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8)
+
+# [3.ntuthesis文档类配置](https://github.com/changbozhu/ntuthesis/wiki/3.-ntuthesis%E6%96%87%E6%A1%A3%E7%B1%BB%E9%85%8D%E7%BD%AE)
