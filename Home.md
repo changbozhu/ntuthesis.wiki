@@ -4,8 +4,6 @@
 <img width="70%" src="https://github.com/changbozhu/ntuthesis/blob/master/titlepage.jpg" alt="ntuthesis">
 </h1>
 
-# 版权声明
-
 任何个人或组织均可基于此模板进行复制、传播、二次开发，但是必须遵守
 [LaTeX项目公共许可证 v1.3c](https://www.latex-project.org/lppl/lppl-1-3c/)  授权，任何违反该许可证使用 `ntuthesis` 的行为均不被允许。
 
