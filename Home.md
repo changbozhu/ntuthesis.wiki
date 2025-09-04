@@ -1,7 +1,7 @@
 # 版权声明
 
 <h1 align="center">
-<img width="70%" src="https://github.com/changbozhu/ntuthesis/blob/master/titlepage.jpg" alt="ntuthesis">
+<img width="70%" src="https://github.com/changbozhu/ntuthesis/blob/master/ntuthesis.gif" alt="ntuthesis">
 </h1>
 
 任何个人或组织均可基于此模板进行复制、传播、二次开发，但是必须遵守
@@ -15,4 +15,4 @@
 
 # [2.ntuthesis快速入门](https://github.com/changbozhu/ntuthesis/wiki/2.ntuthesis%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8)
 
-# [3.ntuthesis文档类配置](https://github.com/changbozhu/ntuthesis/wiki/3.-ntuthesis%E6%96%87%E6%A1%A3%E7%B1%BB%E9%85%8D%E7%BD%AE)
+# [3.ntuthesis文档类配置](https://github.com/changbozhu/ntuthesis/wiki/3.ntuthesis%E6%96%87%E6%A1%A3%E7%B1%BB%E9%85%8D%E7%BD%AE)
